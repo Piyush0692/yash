@@ -1,0 +1,85 @@
+/* GOOGLE FONT */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap");
+
+/* =========================
+   NAVBAR
+========================= */
+
+body {
+  font-family: "Manrope", sans-serif;
+}
+
+header {
+  width: 100%;
+  background: #ffffff;
+  border-bottom: 1px solid #e8eef5;
+}
+
+nav {
+  font-family: "Poppins", sans-serif;
+  background: #ffffff;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+nav img {
+  object-fit: contain;
+}
+
+/* =========================
+   NAV LINKS
+========================= */
+
+nav ul li a {
+  position: relative;
+  font-size: 15px;
+  font-weight: 500;
+  color: #1b2a4e;
+  letter-spacing: 0.3px;
+  transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+nav ul li a:hover {
+  color: #7db8ec;
+}
+
+/* UNDERLINE ANIMATION */
+
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 1.5px;
+  background: #7db8ec;
+  transition: width 0.3s ease;
+}
+
+nav ul li a:hover::after {
+  width: 100%;
+}
+
+/* =========================
+   NAVBAR HEIGHT & SPACING
+========================= */
+
+nav {
+  height: 88px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  nav ul {
+    display: none;
+  }
+}
